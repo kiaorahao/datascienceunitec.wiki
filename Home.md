@@ -1,0 +1,1 @@
+This folder is for the Lab exercise and assignment of subject _Introduction to Data Science_.
